@@ -1,0 +1,5 @@
+[
+  {"userId":"admin_id","product":"iPhone 15","amount":79999,"status":"completed"},
+  {"userId":"customer1","product":"MacBook Pro","amount":129999,"status":"completed"},
+  {"userId":"customer2","product":"AirPods","amount":19999,"status":"pending"}
+]

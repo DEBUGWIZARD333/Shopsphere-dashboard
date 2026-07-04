@@ -1,0 +1,107 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "ShopSphere API",
+  "dateExported": "2026-01-05",
+  "version": "1.1",
+  "folders": [
+    {
+      "name": "Authentication",
+      "requests": [
+        {
+          "name": "Login Admin",
+          "method": "POST",
+          "url": "http://localhost:5000/api/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": {
+            "email": "admin@shopsphere.com",
+            "password": "Admin@123"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "requests": [
+        {
+          "name": "Get All Orders",
+          "method": "GET",
+          "url": "http://localhost:5000/api/orders",
+          "headers": {
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          }
+        },
+        {
+          "name": "Create Order",
+          "method": "POST",
+          "url": "http://localhost:5000/api/orders",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          },
+          "body": {
+            "product": "Test Product",
+            "amount": 100,
+            "status": "completed",
+            "userId": "REPLACE_WITH_USER_ID"
+          }
+        },
+        {
+          "name": "Bulk Create Orders",
+          "method": "POST",
+          "url": "http://localhost:5000/api/orders/bulk",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          },
+          "body": {
+            "orders": [
+              {
+                "product": "Laptop",
+                "amount": 1200,
+                "status": "completed",
+                "userId": "REPLACE_WITH_USER_ID"
+              },
+              {
+                "product": "Monitor",
+                "amount": 350,
+                "status": "completed",
+                "userId": "REPLACE_WITH_USER_ID"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "requests": [
+        {
+          "name": "Total Revenue",
+          "method": "GET",
+          "url": "http://localhost:5000/api/orders/analytics/revenue",
+          "headers": {
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          }
+        },
+        {
+          "name": "Monthly Sales",
+          "method": "GET",
+          "url": "http://localhost:5000/api/orders/analytics/monthly",
+          "headers": {
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          }
+        },
+        {
+          "name": "Top Customers",
+          "method": "GET",
+          "url": "http://localhost:5000/api/orders/analytics/top-customers",
+          "headers": {
+            "Authorization": "Bearer YOUR_TOKEN_HERE"
+          }
+        }
+      ]
+    }
+  ]
+}

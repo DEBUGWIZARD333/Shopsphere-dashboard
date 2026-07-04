@@ -1,0 +1,11 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Bars -->
+  <rect x="10" y="60" width="8" height="30" fill="currentColor" stroke="none"/>
+  <rect x="25" y="45" width="8" height="45" fill="currentColor" stroke="none"/>
+  <rect x="40" y="30" width="8" height="60" fill="currentColor" stroke="none"/>
+  <rect x="55" y="15" width="8" height="75" fill="currentColor" stroke="none"/>
+  
+  <!-- Arrow -->
+  <line x1="25" y1="45" x2="70" y2="5"/>
+  <polygon points="70,5 65,15 75,10" fill="currentColor"/>
+</svg>

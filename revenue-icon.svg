@@ -1,0 +1,7 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Coin bag/wallet -->
+  <path d="M 30 40 Q 30 20 50 20 Q 70 20 70 40 L 70 70 Q 70 80 60 80 L 40 80 Q 30 80 30 70 Z" stroke="currentColor" fill="none"/>
+  <!-- Dollar sign -->
+  <path d="M 50 35 L 50 75" stroke="currentColor"/>
+  <path d="M 45 45 Q 45 40 50 40 Q 55 40 55 45 Q 55 50 50 50 Q 45 50 45 55 Q 45 60 50 60 Q 55 60 55 65" stroke="currentColor"/>
+</svg>

@@ -1,0 +1,39 @@
+ "C:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend"; node server.js
+
+
+
+ Set-Location -LiteralPath "C:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend"; npm install; node server.js
+
+
+
+ cd "C:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend"
+npm install se
+
+n
+
+
+cd "C:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend"
+npm install --legacy-peer-deps
+node server.js
+
+
+
+
+npm install cors helmet socket.io --legacy-peer-deps --no-audit --progress=false; node server.js
+
+npm install jsonwebtoken --legacy-peer-deps --no-audit --progress=false; node server.js
+
+imp: Push-Location "c:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend" ; node server.js
+imp:Push-Location "c:\Users\Arunesh\OneDrive\Desktop\Shop\shopsphere-dashboard\backend" ; node seedOrdersAndCustomers.js
+
+
+
+# terminal 1: run backend
+cd shopsphere-dashboard/backend
+npm install
+npm start
+
+# terminal 2: run frontend
+cd shopsphere-dashboard/frontend
+npm install
+npm start
